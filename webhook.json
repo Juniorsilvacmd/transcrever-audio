@@ -1,0 +1,54 @@
+{
+  "BaseUrl": "https://megafibra.uazapi.com",
+  "EventType": "messages",
+  "message": {
+    "buttonOrListid": "",
+    "chatid": "556392484773@s.whatsapp.net",
+    "content": {
+      "URL": "https://mmg.whatsapp.net/v/t62.7117-24/542959596_1160511906125555_493658235869500301_n.enc?ccb=11-4&oh=01_Q5Aa2QFMkC4YYCvO8ApspaRnIhzyJSyH3_F07AOjDvS5RGyINw&oe=68DE8B50&_nc_sid=5e03e0&mms3=true",
+      "mimetype": "audio/ogg; codecs=opus",
+      "fileSHA256": "7tdtOIFfyebMU3bz7EfjyKWkqMcgKyzdYe6pcwWyON0=",
+      "fileLength": 22150,
+      "seconds": 4,
+      "PTT": true,
+      "mediaKey": "9E6luDn6V37N6WM3lhXuUSGoOH0z4pb3dWWhX/t+nq4=",
+      "fileEncSHA256": "iHTeSKvscH4/s2CGm6uhYP+rCWxJqdvRNs52xdUYiZY=",
+      "directPath": "/v/t62.7117-24/542959596_1160511906125555_493658235869500301_n.enc?ccb=11-4&oh=01_Q5Aa2QFMkC4YYCvO8ApspaRnIhzyJSyH3_F07AOjDvS5RGyINw&oe=68DE8B50&_nc_sid=5e03e0",
+      "mediaKeyTimestamp": 1756823180,
+      "contextInfo": {
+        "expiration": 0,
+        "ephemeralSettingTimestamp": 0,
+        "disappearingMode": {
+          "initiator": 0
+        }
+      },
+      "streamingSidecar": "QM2YBp83a1oNTw==",
+      "waveform": "AAAAAAAAAAAAAAAAABMpNTU1NTQpFwwhNzw8PDo3Oj4+Ozg8QEA/PTs5Lh8TCQAAAAAAAAAAAAAAAAAAAAAAAA=="
+    },
+    "convertOptions": "",
+    "edited": "",
+    "fromMe": false,
+    "groupName": "Unknown",
+    "id": "559491493481:3FDB53AA925C8D43059E",
+    "isGroup": false,
+    "mediaType": "ptt",
+    "messageTimestamp": 1756823181000,
+    "messageType": "AudioMessage",
+    "messageid": "3FDB53AA925C8D43059E",
+    "owner": "559491493481",
+    "quoted": "",
+    "reaction": "",
+    "sender": "249666566365270@lid",
+    "senderName": "Júnior",
+    "sender_lid": "249666566365270@lid",
+    "sender_pn": "556392484773@s.whatsapp.net",
+    "source": "unknown",
+    "status": "",
+    "text": "",
+    "type": "media",
+    "vote": "",
+    "wasSentByApi": false
+  },
+  "owner": "559491493481",
+  "token": "fccca085-091a-43e5-bb1c-03c80ff33360"
+}
